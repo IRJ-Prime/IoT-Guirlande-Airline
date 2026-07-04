@@ -107,16 +107,16 @@ tation       tances       câblées      câblé        connecté     mation    
 
 <div align="center">
 
-| 👤 Membre                                                                                            | 🛠️ Contribution                                                  |
-| :--------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------- |
-| **<a href="#">BAMBO Le Bonheur </a>**                                                                | Programmation Arduino pour la gestion automatique de l'éclairage |
-| **<a href="https://github.com/JamyBee/">BARESSY Samuelle Jamila </a>** | Résistances et Leds - câblage et rôle dans le circuit            |
-| **<a href="#">DANSOU KOFFI Junior </a>**                                                             | Fonctionnement de l'Arduino UNO et montage de la BreadBoard      |
-| **<a href="https://github.com/Thierno-dtd/">DOUTHE Thierno David </a>**            | Application de contrôle Bluetooth et interface                   |
-| **<a href="#">EKOME EKOME Elie Thales </a>**                                                         | Essais de connexion Arduino / BreadBoard / Jumpers               |
-| **<a href="https://github.com/epsilon10763/">EYA'A BILOGHE Norwen </a>**                              | Capteur de mouvement et son intégration                          |
-| **<a href="https://github.com/IRJ-Prime/">ILOUMBOU Roland Junior</a>**                               | Documentation des phases et préparation du rapport               |
-| **<a href="https://github.com/Sam-10-Ph">ISSAMBOU Jean Samuel </a>**                                 | Module Bluetooth et modalités de contrôle à distance             |
+| 👤 Membre                                                                | 🛠️ Contribution                                                  |
+| :----------------------------------------------------------------------- | :--------------------------------------------------------------- |
+| **<a href="https://github.com/Lebonheur2370/">BAMBO Le Bonheur </a>**    | Programmation Arduino pour la gestion automatique de l'éclairage |
+| **<a href="https://github.com/JamyBee/">BARESSY Samuelle Jamila </a>**   | Résistances et Leds - câblage et rôle dans le circuit            |
+| **<a href="https://github.com/Thrylos77/">DANSOU KOFFI Junior </a>**     | Fonctionnement de l'Arduino UNO et montage de la BreadBoard      |
+| **<a href="https://github.com/Thierno-dtd/">DOUTHE Thierno David </a>**  | Application de contrôle Bluetooth et interface                   |
+| **<a href="https://github.com/thethal/">EKOME EKOME Elie Thales </a>**   | Essais de connexion Arduino / BreadBoard / Jumpers               |
+| **<a href="https://github.com/epsilon10763/">EYA'A BILOGHE Norwen </a>** | Capteur de mouvement et son intégration                          |
+| **<a href="https://github.com/IRJ-Prime/">ILOUMBOU Roland Junior</a>**   | Documentation des phases et préparation du rapport               |
+| **<a href="https://github.com/Sam-10-Ph/">ISSAMBOU Jean Samuel </a>**    | Module Bluetooth et modalités de contrôle à distance             |
 
 </div>
 
